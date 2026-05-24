@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+jvm_opts=()
+args=()
+
+for arg in "$@"; do
+    case "$arg" in
+        -Xm*|-D*)
+            jvm_opts+=("$arg")
+            ;;
+        *)
+            args+=("$arg")
+            ;;
+    esac
+done
+
+if [ "${#jvm_opts[@]}" -eq 0 ]; then
+    jvm_opts=(-Xms256m -Xmx4g)
+fi
+
+exec java "${jvm_opts[@]}" -jar /opt/snpeff/SnpSift.jar "${args[@]}"

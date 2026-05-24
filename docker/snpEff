@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+jvm_opts=()
+args=()
+has_config=0
+
+for arg in "$@"; do
+    case "$arg" in
+        -Xm*|-D*)
+            jvm_opts+=("$arg")
+            ;;
+        -c|-config)
+            has_config=1
+            args+=("$arg")
+            ;;
+        *)
+            args+=("$arg")
+            ;;
+    esac
+done
+
+if [ "${#jvm_opts[@]}" -eq 0 ]; then
+    jvm_opts=(-Xms256m -Xmx4g)
+fi
+
+if [ "${#args[@]}" -gt 0 ] && [ "${has_config}" -eq 0 ]; then
+    args+=("-c" "/opt/snpeff/snpEff.config")
+fi
+
+exec java "${jvm_opts[@]}" -jar /opt/snpeff/snpEff.jar "${args[@]}"
