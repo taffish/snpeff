@@ -8,6 +8,13 @@ SnpEff annotates genetic variants with their predicted effects, and SnpSift filt
 
 **[Installation](#installation) · [Data and Databases](#data-and-databases) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
+## What's Included
+
+SnpEff and SnpSift 5.4c share one launcher. Name the desired program after it.
+
+- **Variant annotation** — `snpEff` is the default and `snpeff` is an alias. Genome databases are separate. The upstream download command needs network access.
+- **VCF filtering and field extraction** — `SnpSift` also accepts the aliases `snpSift` and `snpsift`.
+
 ## Installation
 
 New to TAFFISH? [Install TAFFISH](https://github.com/taffish/taffish-docs/blob/main/en/quick-start.en.md#install-taffish) and prepare a supported container backend first.
