@@ -2,9 +2,14 @@
 
 SnpEff annotates genetic variants with their predicted effects, and SnpSift filters the resulting VCF records.
 
-> If you use TAFFISH in your research, please [cite the TAFFISH paper](https://doi.org/10.1093/bioinformatics/btag825).
+SnpEff is developed by the [SnpEff project](https://pcingola.github.io/SnpEff/). [TAFFISH](https://taffish.com) maintains this package and its container images.
 
-**TAFFISH Tool** · `snpeff` · `5.4c-r1` · [Upstream](https://pcingola.github.io/SnpEff/) · [TAFFISH Hub](https://taffish.github.io/en/apps/snpeff/5.4c-r1/)
+> If you find TAFFISH useful in your research, please [cite our paper](https://doi.org/10.1093/bioinformatics/btag825).
+
+**TAFFISH Tool** · `snpeff` · `5.4c-r1`
+
+📖 **Documentation** — Find installation instructions and package help on [TAFFISH Hub](https://taffish.github.io/en/apps/snpeff/5.4c-r1/).\
+📦 **Container images** — Available on [Docker Hub](https://hub.docker.com/r/taffish/snpeff) and [GHCR](https://github.com/taffish/snpeff/pkgs/container/snpeff).
 
 **[Installation](#installation) · [Data and Databases](#data-and-databases) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
